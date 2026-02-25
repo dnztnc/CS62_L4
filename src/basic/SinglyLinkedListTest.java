@@ -1,5 +1,5 @@
 package basic;
-
+import java.util.Iterator;
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -42,6 +42,43 @@ class SinglyLinkedListTest {
 		l.add(3);
 		assertEquals(l.get(0), 3);
 	}
+	// testing removal
+	@Test
+	void testRemove() {
+		l.add(1);
+		l.add(2);
+		int compare = l.get(1);
+		l.remove();
+		assertEquals(l.get(0), compare);
+
+	}
+	// testing size
+	@Test
+	void testSize() {
+		l.add(1);
+		l.add(2);
+		assertEquals(l.size(), 2);
+
+	}
+	// testing clear
+	@Test
+	void testClear() {
+		l.add(1);
+		l.add(2);
+		l.clear();
+		assertEquals(l.size(), 0);
+
+	}
+	// testing isEmpty
+	@Test
+	void testIsEmpty() {
+		l.add(1);
+		l.remove();
+		assertTrue(l.isEmpty());
+
+	}
+
+
 
 	// the convention is to name methods as test+name of method to test + any
 	// particular subcase
