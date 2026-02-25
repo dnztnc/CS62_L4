@@ -4,7 +4,10 @@ import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-import java.util.Iterator;
+
+/* @author Deniz Tanaci
+* This class is used to test the methods of the SinglyLinkedList class with jUnit 
+*/
 
 class SinglyLinkedListTest {
 
